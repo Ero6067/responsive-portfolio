@@ -14,6 +14,11 @@ Each entry groups changes under **Added**, **Changed**, **Fixed**, **Removed** o
 
 Changes waiting for the next release go here.
 
+## [3.1.2] - 2026-12-08
+
+### Changed
+- The contact email is now me@krislafrance.com on every page: the home page address, the Contact links in the header and menu, the email icons and the About page's "Get in touch" button.
+
 ## [3.1.1] - 2026-12-08
 
 ### Added
@@ -123,7 +128,8 @@ The original site, built between May and October 2019.
 - Super Neon Colosseum project with a Bootstrap modal and carousel.
 - Font Awesome icons and links to LinkedIn and GitHub.
 
-[Unreleased]: https://github.com/Ero6067/responsive-portfolio/compare/v3.1.1...HEAD
+[Unreleased]: https://github.com/Ero6067/responsive-portfolio/compare/v3.1.2...HEAD
+[3.1.2]: https://github.com/Ero6067/responsive-portfolio/compare/v3.1.1...v3.1.2
 [3.1.1]: https://github.com/Ero6067/responsive-portfolio/compare/v3.1.0...v3.1.1
 [3.1.0]: https://github.com/Ero6067/responsive-portfolio/compare/v3.0.0...v3.1.0
 [3.0.0]: https://github.com/Ero6067/responsive-portfolio/compare/v2.0.1...v3.0.0
