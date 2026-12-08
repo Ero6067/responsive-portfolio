@@ -1,0 +1,81 @@
+# Changelog
+
+Every update to this site is recorded here, newest first.
+
+The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/):
+
+- **Major** (3.0.0): a redesign or a change to how the site is built
+- **Minor** (2.1.0): new pages, sections or projects
+- **Patch** (2.0.1): fixes, copy edits and small tweaks
+
+Each entry groups changes under **Added**, **Changed**, **Fixed**, **Removed** or **Security**.
+
+## [Unreleased]
+
+Changes waiting for the next release go here.
+
+## [2.0.1] - 2026-12-07
+
+### Added
+- `CHANGELOG.md` to record every update to the site.
+
+### Changed
+- Rewrote `README.md` as a summary of the project: what the site is, its pages, how it's built, its structure, and how to run and publish it.
+
+## [2.0.0] - 2026-12-07
+
+A full redesign. It keeps the original look and rebuilds the site with no dependencies.
+
+### Added
+- Header navigation on wide screens (900px and up). The slide-in menu is now for phones and tablets.
+- A featured work section on the home page: Super Neon Colosseum, Event Booking and the Marvel: Crisis Protocol List Builder.
+- A case study page for Super Neon Colosseum: challenge, role, process, screenshot carousel, outcome and lessons.
+- An experience timeline on the About page: The Coalition, Electronic Arts, Keywords Studios, Rain City Games and Vancouver Film School.
+- Projects from GitHub: Marvel: Crisis Protocol List Builder, eCom Shop, Event Booking, PlayConnect and Retro Space Shooter.
+- Generated neon covers for projects without screenshots.
+- Meta descriptions, Open Graph tags, a favicon and theme colour on every page.
+- Accessibility: a skip link, a real menu `<button>` with `aria-expanded`, Escape to close the menu, `inert` on the closed menu, visible focus styles, descriptive alt text, `rel="noopener"` on new-tab links and `prefers-reduced-motion` support.
+- Responsive layouts for every common screen, from 320px phones and phones in landscape to tablets and 4K monitors, with roughly 44px tap targets on touch screens.
+
+### Changed
+- The site now lives at the repo root instead of `dist/`.
+- Styles are plain CSS with custom properties instead of Sass.
+- The About page reflects current experience in quality and game development, with two skill groups.
+- Super Neon Colosseum details now give the full role: gameplay, UI and audio programmer, built in Unreal Engine 4 with C++ and Wwise.
+- The Super Neon Colosseum screenshot slideshow moved to the case study page and uses CSS scroll-snap instead of Bootstrap's carousel.
+- Image file names are lowercase.
+- The footer year updates itself.
+
+### Fixed
+- Unclosed `<h1>`, `<span>` and `<h2>` tags on the About page.
+- An `<h3>` nested inside an `<h2>` on the home page.
+- Logo images that failed to load on case-sensitive hosts such as GitHub Pages.
+- Invalid CSS values (`background: …, 0.5` and `font-weight: 300px`).
+- Keyboard focus outlines that were hidden by `button:focus { outline: none }`.
+- Dead placeholder links (`href="#"`) on four project cards, and a duplicated project image.
+- The broken retail calculator link, which pointed at a missing submodule.
+
+### Removed
+- Bootstrap 4, jQuery, Popper and Font Awesome.
+- The `node-sass` build, `package.json` and `package-lock.json`.
+- The `scss/` source folder and `dist/` build folder.
+- The `retail-calculator` git submodule.
+- Unused images: stock project photos, the old screenshot, banner background and duplicate logos.
+
+### Security
+- Removing `package.json` and `package-lock.json` removes the source of the 64 Dependabot alerts (5 critical, 37 high, 22 moderate) raised against the old node-sass dependency tree.
+
+## [1.0.0] - 2019-10-07
+
+The original site, built between May and October 2019.
+
+### Added
+- Home, About and Work pages with a split-screen slide-in menu.
+- Sass source compiled with `node-sass`, using CSS Grid layouts.
+- Super Neon Colosseum project with a Bootstrap modal and carousel.
+- Font Awesome icons and links to LinkedIn and GitHub.
+
+[Unreleased]: https://github.com/Ero6067/responsive-portfolio/compare/v2.0.1...HEAD
+[2.0.1]: https://github.com/Ero6067/responsive-portfolio/compare/v2.0.0...v2.0.1
+[2.0.0]: https://github.com/Ero6067/responsive-portfolio/compare/v1.0.0...v2.0.0
+[1.0.0]: https://github.com/Ero6067/responsive-portfolio/releases/tag/v1.0.0

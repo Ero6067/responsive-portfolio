@@ -1,41 +1,56 @@
-# Kris Lafrance — Portfolio (redesign)
+# Kris Lafrance — Portfolio
 
-Responsive portfolio for web, UX and game work. It keeps the original look: navy and cyan, Dosis/Lato, the Tokyo arcade hero and the split-screen slide-in menu. It's rebuilt with no dependencies.
+The personal portfolio site of Kris Lafrance, a Vancouver-based quality designer and game developer. It shows who I am, where I've worked (The Coalition, Electronic Arts, Keywords Studios) and a selection of game and web projects, including a case study of the Unreal Engine game *Super Neon Colosseum*.
 
-## Run it
+The look is neon arcade: deep navy, cyan glow, Dosis and Lato type, a Tokyo arcade photo behind the hero, and a split-screen menu that slides in from both sides.
 
-Open `index.html` in a browser, or serve the folder:
+## What's on the site
+
+| Page | What it shows |
+|---|---|
+| **Home** (`index.html`) | Name, tagline and contact links over the arcade hero, then a featured work section with three highlighted projects |
+| **About** (`about.html`) | Bio, skills, quick facts and an experience timeline |
+| **Portfolio** (`work.html`) | All projects as cards with tags and links to the code |
+| **Case study** (`case-super-neon-colosseum.html`) | The challenge, my role, process, screenshots and outcome for *Super Neon Colosseum* |
+
+## Built with
+
+- **HTML, CSS and JavaScript only**: no frameworks, libraries or build step.
+- **Modern CSS**: custom properties, Grid, `clamp()` type scaling and scroll-snap for the screenshot carousel.
+- **Native browser features**: inline SVG icons, and `inert` to keep the closed menu out of keyboard reach.
+- **Responsive**: tested from 320px phones through tablets and laptops to 4K monitors, with touch-sized controls on touch screens.
+- **Accessible**: keyboard navigation, visible focus styles, a skip link, descriptive alt text and `prefers-reduced-motion` support.
+
+## Project structure
+
+```
+index.html                      Home
+about.html                      About
+work.html                       Portfolio
+case-super-neon-colosseum.html  Case study (use as a template for more)
+css/main.css                    All styles
+js/main.js                      Menu, header and carousel behaviour
+img/                            Images (lowercase file names)
+CHANGELOG.md                    History of changes
+```
+
+## Run it locally
+
+Open `index.html` in a browser. To test everything exactly as it behaves online, serve the folder instead:
 
 ```
 npx serve .
 ```
 
-There is no build step. The site is plain HTML, CSS (custom properties) and JS.
+## Publish it
 
-## Pages
+Turn on GitHub Pages under **Settings → Pages** and deploy from the `master` branch, root folder.
 
-- `index.html`: hero plus a featured work section
-- `about.html`
-- `work.html`: all projects
-- `case-super-neon-colosseum.html`: case study. Dashed magenta "To fill in" blocks mark content to write. Copy this file to make case studies for other projects.
+## Changelog
 
-Wide screens (900px and up) show the links in the header. Smaller screens use the slide-in overlay menu.
+Every update is recorded in [CHANGELOG.md](CHANGELOG.md).
 
-## What changed from the original
+## Contact
 
-**Fixes**
-- `about.html`: unclosed `<h1>`, `<span>` and `<h2>` broke the page structure.
-- `index.html`: an `<h3>` sat inside an `<h2>`, which is invalid HTML.
-- Images were case-mismatched (`Logo_250.png` vs `logo_250.png`, `Logo_150.jpg` vs `logo_150.jpg`). They broke on Linux hosts such as GitHub Pages. Every file name is lowercase now.
-- Invalid CSS: `background: …, 0.5` and `font-weight: 300px`. Unused `job1`–`job3` grid areas were removed.
-- The `button:focus { outline: none }` rule hid keyboard focus. It's replaced with `:focus-visible` styling.
-- The retail calculator link pointed at a git submodule path that 404s. That card has been replaced by the eCom Shop project.
-- Four placeholder cards (`href="#"`, one duplicated image) are replaced with real projects.
-- The footer year is no longer hard-coded to 2019.
-- `node-sass` is deprecated and does not install on current Node. The Sass pipeline is replaced with plain CSS, so there's no build step.
-
-**Removed dependencies:** Bootstrap 4, jQuery, Popper and Font Awesome. The modal is a native `<dialog>`, the carousel uses CSS scroll-snap, and the icons are inline SVG.
-
-**Accessibility:** the menu button is a real `<button>` with `aria-expanded`, Escape closes the menu, the closed menu is `inert`, and there's a skip link, descriptive alt text, `rel="noopener"` on new-tab links and `prefers-reduced-motion` support.
-
-**SEO:** meta descriptions, Open Graph tags, a favicon and theme-color.
+- GitHub: [Ero6067](https://github.com/Ero6067)
+- LinkedIn: [krislafrance](https://www.linkedin.com/in/krislafrance)
