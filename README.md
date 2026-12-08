@@ -1,5 +1,7 @@
 # Kris Lafrance — Portfolio
 
+**Live site: [ero6067.github.io/responsive-portfolio](https://ero6067.github.io/responsive-portfolio/)**
+
 The personal portfolio site of Kris Lafrance, a Vancouver-based quality designer and game developer. It shows who I am, where I've worked (The Coalition, Electronic Arts, Keywords Studios) and a selection of game and web projects, including a case study of the Unreal Engine game *Super Neon Colosseum*.
 
 The look is neon arcade: deep navy, cyan glow, Dosis and Lato type, a Tokyo arcade photo behind the hero, and a split-screen menu that slides in from both sides.
@@ -66,7 +68,7 @@ The compiled `js/main.js` is committed, so the site works on GitHub Pages with n
 
 ## Publish it
 
-Turn on GitHub Pages under **Settings → Pages** and deploy from the `master` branch, root folder.
+The site is published with GitHub Pages from the `master` branch, root folder (**Settings → Pages**). Every push to `master` updates the live site within a minute or two.
 
 ## Changelog
 

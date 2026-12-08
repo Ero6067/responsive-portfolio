@@ -14,6 +14,14 @@ Each entry groups changes under **Added**, **Changed**, **Fixed**, **Removed** o
 
 Changes waiting for the next release go here.
 
+## [3.1.1] - 2026-12-08
+
+### Added
+- A link to the live site at the top of the README.
+
+### Changed
+- The README's publish section now describes the live GitHub Pages setup.
+
 ## [3.1.0] - 2026-12-08
 
 The site is lighter and faster. Images went from about 1.7 MB to about 0.5 MB, and scrolling repaints less.
@@ -115,7 +123,8 @@ The original site, built between May and October 2019.
 - Super Neon Colosseum project with a Bootstrap modal and carousel.
 - Font Awesome icons and links to LinkedIn and GitHub.
 
-[Unreleased]: https://github.com/Ero6067/responsive-portfolio/compare/v3.1.0...HEAD
+[Unreleased]: https://github.com/Ero6067/responsive-portfolio/compare/v3.1.1...HEAD
+[3.1.1]: https://github.com/Ero6067/responsive-portfolio/compare/v3.1.0...v3.1.1
 [3.1.0]: https://github.com/Ero6067/responsive-portfolio/compare/v3.0.0...v3.1.0
 [3.0.0]: https://github.com/Ero6067/responsive-portfolio/compare/v2.0.1...v3.0.0
 [2.0.1]: https://github.com/Ero6067/responsive-portfolio/compare/v2.0.0...v2.0.1
