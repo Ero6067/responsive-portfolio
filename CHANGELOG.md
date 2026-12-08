@@ -14,6 +14,27 @@ Each entry groups changes under **Added**, **Changed**, **Fixed**, **Removed** o
 
 Changes waiting for the next release go here.
 
+## [3.0.0] - 2026-12-07
+
+The site's script is now written in TypeScript. Nothing changes for visitors.
+
+### Added
+- `src/main.ts`: the site's script in strict TypeScript, split into typed functions for the menu, header, footer year and carousel.
+- `package.json` with `build`, `watch` and `typecheck` scripts, and TypeScript 7.0.2 as the only development dependency.
+- `tsconfig.json` with strict settings (`strict`, `noUncheckedIndexedAccess`, `exactOptionalPropertyTypes`, no unused locals or parameters), compiling `src/` to `js/`.
+- A Develop section in the README covering setup and build commands.
+
+### Changed
+- `js/main.js` is now compiled from `src/main.ts` and committed, so GitHub Pages still serves the site with no build step.
+
+### Fixed
+- The footer year assigned a number to `textContent`. It's now a string.
+- The carousel no longer throws if its track or parent element is missing, or divides by zero when the track has no width.
+- Strict type checking flagged 18 issues in the old JavaScript. The TypeScript version has none.
+
+### Removed
+- Unused project dialog code from the script (no page uses a dialog since 2.0.0).
+
 ## [2.0.1] - 2026-12-07
 
 ### Added
@@ -75,7 +96,8 @@ The original site, built between May and October 2019.
 - Super Neon Colosseum project with a Bootstrap modal and carousel.
 - Font Awesome icons and links to LinkedIn and GitHub.
 
-[Unreleased]: https://github.com/Ero6067/responsive-portfolio/compare/v2.0.1...HEAD
+[Unreleased]: https://github.com/Ero6067/responsive-portfolio/compare/v3.0.0...HEAD
+[3.0.0]: https://github.com/Ero6067/responsive-portfolio/compare/v2.0.1...v3.0.0
 [2.0.1]: https://github.com/Ero6067/responsive-portfolio/compare/v2.0.0...v2.0.1
 [2.0.0]: https://github.com/Ero6067/responsive-portfolio/compare/v1.0.0...v2.0.0
 [1.0.0]: https://github.com/Ero6067/responsive-portfolio/releases/tag/v1.0.0

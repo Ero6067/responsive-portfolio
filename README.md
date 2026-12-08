@@ -15,7 +15,7 @@ The look is neon arcade: deep navy, cyan glow, Dosis and Lato type, a Tokyo arca
 
 ## Built with
 
-- **HTML, CSS and JavaScript only**: no frameworks, libraries or build step.
+- **HTML, CSS and TypeScript**: the script is written in strict TypeScript and compiled to plain JavaScript. There are no frameworks or runtime libraries. TypeScript is the only development dependency.
 - **Modern CSS**: custom properties, Grid, `clamp()` type scaling and scroll-snap for the screenshot carousel.
 - **Native browser features**: inline SVG icons, and `inert` to keep the closed menu out of keyboard reach.
 - **Responsive**: tested from 320px phones through tablets and laptops to 4K monitors, with touch-sized controls on touch screens.
@@ -29,8 +29,10 @@ about.html                      About
 work.html                       Portfolio
 case-super-neon-colosseum.html  Case study (use as a template for more)
 css/main.css                    All styles
-js/main.js                      Menu, header and carousel behaviour
+src/main.ts                     Menu, header and carousel behaviour (TypeScript source)
+js/main.js                      Compiled from src/main.ts — don't edit by hand
 img/                            Images (lowercase file names)
+package.json, tsconfig.json     TypeScript build setup
 CHANGELOG.md                    History of changes
 ```
 
@@ -41,6 +43,24 @@ Open `index.html` in a browser. To test everything exactly as it behaves online,
 ```
 npx serve .
 ```
+
+## Develop
+
+You need [Node.js](https://nodejs.org/) (LTS). Install TypeScript once:
+
+```
+npm install
+```
+
+Then edit `src/main.ts` and compile it:
+
+| Command | What it does |
+|---|---|
+| `npm run build` | Compiles `src/main.ts` to `js/main.js` |
+| `npm run watch` | Recompiles every time you save |
+| `npm run typecheck` | Checks types without writing any files |
+
+The compiled `js/main.js` is committed, so the site works on GitHub Pages with no build step. Run `npm run build` before each commit.
 
 ## Publish it
 

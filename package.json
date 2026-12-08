@@ -1,0 +1,20 @@
+{
+	"name": "responsive-portfolio",
+	"version": "3.0.0",
+	"private": true,
+	"description": "Kris Lafrance's portfolio site, written in TypeScript and compiled to plain JavaScript.",
+	"author": "Kris Lafrance",
+	"license": "ISC",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/Ero6067/responsive-portfolio.git"
+	},
+	"scripts": {
+		"build": "tsc",
+		"watch": "tsc --watch",
+		"typecheck": "tsc --noEmit"
+	},
+	"devDependencies": {
+		"typescript": "7.0.2"
+	}
+}
