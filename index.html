@@ -12,7 +12,9 @@
 		<meta property="og:type" content="website" />
 		<meta property="og:title" content="Kris Lafrance | Software Engineer &amp; UX Designer" />
 		<meta property="og:description" content="Websites, web apps and games: UI/UX, front-end and game systems." />
-		<meta property="og:image" content="img/tokyo-arcade.jpg" />
+		<meta property="og:url" content="https://ero6067.github.io/responsive-portfolio/" />
+		<meta property="og:image" content="https://ero6067.github.io/responsive-portfolio/img/og-home.jpg" />
+		<meta name="twitter:card" content="summary_large_image" />
 		<link rel="icon" href="img/logo-250.png" type="image/png" />
 		<link rel="preconnect" href="https://fonts.googleapis.com" />
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -21,6 +23,10 @@
 			href="https://fonts.googleapis.com/css2?family=Dosis:wght@300;400;500;600&family=Lato:wght@400;700&display=swap"
 		/>
 		<link rel="stylesheet" href="css/main.css" />
+		<!-- Start fetching the hero photo straight away; the media queries match css/main.css -->
+		<link rel="preload" as="image" type="image/webp" href="img/tokyo-arcade-1280.webp" media="(max-width: 1280px)" fetchpriority="high" />
+		<link rel="preload" as="image" type="image/webp" href="img/tokyo-arcade-1920.webp" media="(min-width: 1281px) and (max-width: 1920px)" fetchpriority="high" />
+		<link rel="preload" as="image" type="image/webp" href="img/tokyo-arcade-2560.webp" media="(min-width: 1921px)" fetchpriority="high" />
 	</head>
 
 	<body class="home">
@@ -35,7 +41,7 @@
 
 		<header class="site-header">
 			<a class="brand" href="index.html" aria-label="Kris Lafrance, home">
-				<img src="img/logo-250.png" alt="" width="40" height="40" />
+				<img src="img/logo-80.webp" alt="" width="40" height="40" />
 			</a>
 			<nav class="header-nav" aria-label="Primary">
 				<a href="index.html" aria-current="page">Home</a>
@@ -52,7 +58,7 @@
 
 		<nav id="site-menu" class="menu" aria-label="Main">
 			<div class="menu-branding">
-				<img class="portrait" src="img/logo-250.png" alt="" width="220" height="220" />
+				<img class="portrait" src="img/logo-250.webp" alt="" width="220" height="220" loading="lazy" />
 				<p>Web &middot; UX &middot; Games</p>
 			</div>
 			<ul class="menu-nav">
@@ -103,7 +109,7 @@
 					<div class="featured-grid">
 						<article class="card lead">
 							<a class="card-media" href="case-super-neon-colosseum.html" tabindex="-1" aria-hidden="true">
-								<img src="img/projects/snc-02.jpg" alt="" loading="lazy" />
+								<img src="img/projects/snc-02-1280.webp" srcset="img/projects/snc-02-640.webp 640w, img/projects/snc-02-1280.webp 1280w" sizes="(min-width: 900px) 60vw, 100vw" alt="" loading="lazy" width="1280" height="723" />
 								<span class="card-badge">Case study</span>
 							</a>
 							<div class="card-body">

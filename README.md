@@ -19,6 +19,7 @@ The look is neon arcade: deep navy, cyan glow, Dosis and Lato type, a Tokyo arca
 - **Modern CSS**: custom properties, Grid, `clamp()` type scaling and scroll-snap for the screenshot carousel.
 - **Native browser features**: inline SVG icons, and `inert` to keep the closed menu out of keyboard reach.
 - **Responsive**: tested from 320px phones through tablets and laptops to 4K monitors, with touch-sized controls on touch screens.
+- **Fast**: WebP images in phone and desktop sizes, a preloaded hero photo and no runtime libraries. The whole home page is about 0.3 MB.
 - **Accessible**: keyboard navigation, visible focus styles, a skip link, descriptive alt text and `prefers-reduced-motion` support.
 
 ## Project structure
@@ -31,8 +32,9 @@ case-super-neon-colosseum.html  Case study (use as a template for more)
 css/main.css                    All styles
 src/main.ts                     Menu, header and carousel behaviour (TypeScript source)
 js/main.js                      Compiled from src/main.ts — don't edit by hand
-img/                            Images (lowercase file names)
+img/                            Images: WebP for the site, JPG for link previews
 package.json, tsconfig.json     TypeScript build setup
+.github/dependabot.yml          Monthly TypeScript update check
 CHANGELOG.md                    History of changes
 ```
 

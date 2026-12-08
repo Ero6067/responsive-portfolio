@@ -14,6 +14,25 @@ Each entry groups changes under **Added**, **Changed**, **Fixed**, **Removed** o
 
 Changes waiting for the next release go here.
 
+## [3.1.0] - 2026-12-08
+
+The site is lighter and faster. Images went from about 1.7 MB to about 0.5 MB, and scrolling repaints less.
+
+### Added
+- WebP versions of every image, with 640px and 1280px sizes for screenshots so phones download the smaller one (`srcset` and `sizes`).
+- Three sizes of the arcade photo (1280, 1920 and 2560px), chosen by screen width, and a preload on the home page so it starts downloading straight away.
+- Link-preview tags (`og:url`, `og:image`, `twitter:card`) on every page, using full addresses on GitHub Pages, plus 1200px JPG preview images (`og-home.jpg`, `og-snc.jpg`).
+- `.github/dependabot.yml` to keep TypeScript up to date with a monthly check.
+
+### Changed
+- The page backdrop and the arcade photo now sit on a fixed layer instead of using `background-attachment: fixed`, which the browser repainted on every scroll. The photo now stays still on phones too.
+- Every image has a width and height, so the page no longer jumps while images load.
+- The header logo uses an 80px image instead of the 250px one.
+
+### Removed
+- The original JPG and PNG images (still in the git history).
+- Unused project dialog styles from `css/main.css`.
+
 ## [3.0.0] - 2026-12-07
 
 The site's script is now written in TypeScript. Nothing changes for visitors.
@@ -96,7 +115,8 @@ The original site, built between May and October 2019.
 - Super Neon Colosseum project with a Bootstrap modal and carousel.
 - Font Awesome icons and links to LinkedIn and GitHub.
 
-[Unreleased]: https://github.com/Ero6067/responsive-portfolio/compare/v3.0.0...HEAD
+[Unreleased]: https://github.com/Ero6067/responsive-portfolio/compare/v3.1.0...HEAD
+[3.1.0]: https://github.com/Ero6067/responsive-portfolio/compare/v3.0.0...v3.1.0
 [3.0.0]: https://github.com/Ero6067/responsive-portfolio/compare/v2.0.1...v3.0.0
 [2.0.1]: https://github.com/Ero6067/responsive-portfolio/compare/v2.0.0...v2.0.1
 [2.0.0]: https://github.com/Ero6067/responsive-portfolio/compare/v1.0.0...v2.0.0

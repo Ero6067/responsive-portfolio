@@ -1,0 +1,8 @@
+# Keeps the TypeScript compiler (the only npm package) up to date.
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    open-pull-requests-limit: 3
