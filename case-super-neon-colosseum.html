@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Super Neon Colosseum, case study | Kris Lafrance</title>
+		<meta
+			name="description"
+			content="Case study: UI/UX, game mechanics and audio for Super Neon Colosseum, an Unreal Engine multiplayer arena game built by a team of six at Vancouver Film School."
+		/>
+		<meta name="theme-color" content="#10162f" />
+		<meta property="og:type" content="article" />
+		<meta property="og:title" content="Super Neon Colosseum, case study" />
+		<meta property="og:image" content="img/projects/snc-cover.jpg" />
+		<link rel="icon" href="img/logo-250.png" type="image/png" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			rel="stylesheet"
+			href="https://fonts.googleapis.com/css2?family=Dosis:wght@300;400;500;600&family=Lato:wght@400;700&display=swap"
+		/>
+		<link rel="stylesheet" href="css/main.css" />
+	</head>
+
+	<body>
+		<svg width="0" height="0" style="position: absolute" aria-hidden="true">
+			<symbol id="i-github" viewBox="0 0 24 24"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57l-.02-2.04c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.43.37.81 1.1.81 2.22l-.01 3.29c0 .32.21.69.82.57A12 12 0 0 0 12 .3"/></symbol>
+			<symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05a3.74 3.74 0 0 1 3.37-1.85c3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zm1.78 13.02H3.56V9h3.56v11.45zM22.22 0H1.77C.8 0 0 .77 0 1.73v20.54C0 23.23.8 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></symbol>
+			<symbol id="i-mail" viewBox="0 0 24 24"><path d="M2 4h20a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm0 2v.5l10 6.25L22 6.5V6H2zm20 2.86-9.47 5.92a1 1 0 0 1-1.06 0L2 8.86V18h20V8.86z"/></symbol>
+			<symbol id="i-external" viewBox="0 0 24 24"><path d="M14 3h7v7h-2V6.41l-9.29 9.3-1.42-1.42 9.3-9.29H14V3zM5 5h6v2H5v12h12v-6h2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/></symbol>
+		</svg>
+
+		<a class="skip-link" href="#main">Skip to content</a>
+
+		<header class="site-header">
+			<a class="brand" href="index.html">
+				<img src="img/logo-250.png" alt="" width="40" height="40" />
+				<span>Kris Lafrance</span>
+			</a>
+			<nav class="header-nav" aria-label="Primary">
+				<a href="index.html">Home</a>
+				<a href="about.html">About</a>
+				<a href="work.html" aria-current="page">Work</a>
+				<a href="mailto:kris.lafrance6067@gmail.com">Contact</a>
+			</nav>
+			<button class="menu-btn" type="button" aria-controls="site-menu" aria-expanded="false" aria-label="Open menu">
+				<span class="btn-line"></span>
+				<span class="btn-line"></span>
+				<span class="btn-line"></span>
+			</button>
+		</header>
+
+		<nav id="site-menu" class="menu" aria-label="Main">
+			<div class="menu-branding">
+				<img class="portrait" src="img/logo-250.png" alt="" width="220" height="220" />
+				<p>Web &middot; UX &middot; Games</p>
+			</div>
+			<ul class="menu-nav">
+				<li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+				<li class="nav-item"><a href="about.html" class="nav-link">About Me</a></li>
+				<li class="nav-item"><a href="work.html" class="nav-link" aria-current="page">Portfolio</a></li>
+				<li class="nav-item"><a href="mailto:kris.lafrance6067@gmail.com" class="nav-link">Contact</a></li>
+			</ul>
+		</nav>
+
+		<!--
+			CASE STUDY TEMPLATE
+			Everything inside a .todo block is a prompt for you to replace with your own words.
+			Copy this file to make case studies for other projects.
+		-->
+		<main id="main" class="page">
+			<a class="back-link" href="work.html">&larr; All work</a>
+
+			<header class="case-head">
+				<p class="eyebrow">Case study &middot; Gameplay, UI &amp; audio</p>
+				<h1 class="lg-heading">Super Neon <span class="accent">Colosseum</span></h1>
+				<p class="case-summary">
+					An '80s-inspired third-person multiplayer arena shooter built in Unreal Engine 4 at Vancouver Film
+					School. I programmed the core gameplay, the UI and the audio systems.
+				</p>
+			</header>
+
+			<figure class="case-hero">
+				<img src="img/projects/snc-cover.jpg" alt="Super Neon Colosseum title screen: chrome lettering over a glowing neon triangle" width="1280" height="850" />
+			</figure>
+
+			<dl class="case-meta">
+				<div><dt>My role</dt><dd>Gameplay, UI &amp; audio programmer</dd></div>
+				<div><dt>Team</dt><dd>6 core developers + 7 part-time</dd></div>
+				<div><dt>When</dt><dd>Jul &ndash; Nov 2017, Vancouver Film School</dd></div>
+				<div><dt>Tools</dt><dd>Unreal Engine 4, C++, Wwise</dd></div>
+			</dl>
+
+			<section class="case-section" aria-labelledby="s1">
+				<header><span class="case-num">01</span><h2 id="s1">The challenge</h2></header>
+				<div class="case-content">
+					<p>
+						Ship a complete, playable multiplayer game as a student team, with a visual identity strong
+						enough to stand out in the VFS Arcade.
+					</p>
+					<div class="todo">
+						What was the brief or goal? Who were the players you designed for? What made it hard (time,
+						team size, networking, readability in a fast arena)? Two or three sentences.
+					</div>
+				</div>
+			</section>
+
+			<section class="case-section" aria-labelledby="s2">
+				<header><span class="case-num">02</span><h2 id="s2">My role</h2></header>
+				<div class="case-content">
+					<p>
+						I was one of six core developers (with seven more part-time) and covered three programming roles:
+					</p>
+					<ul class="ticks">
+						<li>
+							<strong>Gameplay programmer:</strong> built most of the major gameplay, including combat with two
+							weapon systems and a melee attack tied to a boost mechanic I also developed. I used a modular
+							component system so designers could tune it without code.
+						</li>
+						<li>
+							<strong>UI programmer:</strong> built the HUD that shows players' health and energy in a readable
+							way at speed, plus the front-end navigation, including a "Bonus" menu showcasing content that
+							didn't make it into the game.
+						</li>
+						<li>
+							<strong>Audio programmer:</strong> integrated Wwise with the audio engineer and wired gameplay
+							events to audio feedback in C++. I worked with the network programmer so audio replicated to
+							every player.
+						</li>
+					</ul>
+				</div>
+			</section>
+
+			<section class="case-section" aria-labelledby="s3">
+				<header><span class="case-num">03</span><h2 id="s3">Process</h2></header>
+				<div class="case-content">
+					<div class="steps">
+						<div class="panel">
+							<h3>Research &amp; mood</h3>
+							<p class="todo">Reference games, the synthwave / retro-arcade look, early mood boards.</p>
+						</div>
+						<div class="panel">
+							<h3>Flows &amp; wireframes</h3>
+							<p class="todo">Menu flow, HUD layout sketches. Add an image if you still have them.</p>
+						</div>
+						<div class="panel">
+							<h3>Prototype in Unreal</h3>
+							<p class="todo">First playable build: what you tested and what broke.</p>
+						</div>
+						<div class="panel">
+							<h3>Playtest &amp; iterate</h3>
+							<p class="todo">What players struggled with and what you changed because of it.</p>
+						</div>
+					</div>
+
+					<figure class="gallery">
+						<div class="carousel" aria-roledescription="carousel" aria-label="Super Neon Colosseum screenshots">
+							<div class="carousel-track" tabindex="0">
+								<img src="img/projects/snc-01.png" alt="Super Neon Colosseum key art" loading="lazy" />
+								<img src="img/projects/snc-02.jpg" alt="In-game view of the neon arena" loading="lazy" />
+								<img src="img/projects/snc-03.jpg" alt="Super Neon Colosseum gameplay screenshot" loading="lazy" />
+								<img src="img/projects/snc-04.jpg" alt="Super Neon Colosseum gameplay screenshot" loading="lazy" />
+							</div>
+							<button class="icon-btn prev" type="button" aria-label="Previous image">&lsaquo;</button>
+							<button class="icon-btn next" type="button" aria-label="Next image">&rsaquo;</button>
+						</div>
+						<div class="dots"></div>
+						<figcaption>Final build screenshots. Use the arrows or swipe.</figcaption>
+					</figure>
+				</div>
+			</section>
+
+			<section class="case-section" aria-labelledby="s4">
+				<header><span class="case-num">04</span><h2 id="s4">Outcome</h2></header>
+				<div class="case-content">
+					<p>
+						The team shipped a finished multiplayer game, now featured on the VFS Arcade.
+					</p>
+					<div class="todo">
+						Any results you can point to: player feedback, awards, showcase reactions, what went well in
+						the final build.
+					</div>
+					<div class="case-cta">
+						<a class="btn btn-primary" href="http://community.vfs.com/arcade/game/super-neon-colosseum/" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" aria-hidden="true"><use href="#i-external" /></svg>VFS Arcade page
+						</a>
+						<a class="btn btn-ghost" href="https://github.com/Ero6067/SuperNeonColosseum" target="_blank" rel="noopener noreferrer">
+							<svg class="icon" aria-hidden="true"><use href="#i-github" /></svg>Source code
+						</a>
+					</div>
+				</div>
+			</section>
+
+			<section class="case-section" aria-labelledby="s5">
+				<header><span class="case-num">05</span><h2 id="s5">What I learned</h2></header>
+				<div class="case-content">
+					<div class="todo">
+						One or two lessons that carried into your web work, e.g. designing for feedback at speed,
+						working with artists, or scoping for a deadline.
+					</div>
+				</div>
+			</section>
+
+			<a class="next-project" href="work.html">
+				<span><small>Keep exploring</small><strong>See all projects</strong></span>
+				<span class="arrow" aria-hidden="true">&rarr;</span>
+			</a>
+		</main>
+
+		<footer class="site-footer">
+			<div class="social">
+				<a href="https://www.linkedin.com/in/krislafrance" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)"><svg class="icon" aria-hidden="true"><use href="#i-linkedin" /></svg></a>
+				<a href="https://github.com/Ero6067" target="_blank" rel="noopener noreferrer" aria-label="GitHub (opens in a new tab)"><svg class="icon" aria-hidden="true"><use href="#i-github" /></svg></a>
+				<a href="mailto:kris.lafrance6067@gmail.com" aria-label="Email"><svg class="icon" aria-hidden="true"><use href="#i-mail" /></svg></a>
+			</div>
+			&copy; <span data-year>2026</span> Kris Lafrance
+		</footer>
+
+		<script src="js/main.js" defer></script>
+	</body>
+</html>
