@@ -14,6 +14,11 @@ Each entry groups changes under **Added**, **Changed**, **Fixed**, **Removed** o
 
 Changes waiting for the next release go here.
 
+## [3.2.1] - 2026-12-08
+
+### Removed
+- Wwise from the About page's Development skills. It's still mentioned where it describes the 2017 Super Neon Colosseum work.
+
 ## [3.2.0] - 2026-12-08
 
 ### Added
@@ -140,7 +145,8 @@ The original site, built between May and October 2019.
 - Super Neon Colosseum project with a Bootstrap modal and carousel.
 - Font Awesome icons and links to LinkedIn and GitHub.
 
-[Unreleased]: https://github.com/Ero6067/responsive-portfolio/compare/v3.2.0...HEAD
+[Unreleased]: https://github.com/Ero6067/responsive-portfolio/compare/v3.2.1...HEAD
+[3.2.1]: https://github.com/Ero6067/responsive-portfolio/compare/v3.2.0...v3.2.1
 [3.2.0]: https://github.com/Ero6067/responsive-portfolio/compare/v3.1.2...v3.2.0
 [3.1.2]: https://github.com/Ero6067/responsive-portfolio/compare/v3.1.1...v3.1.2
 [3.1.1]: https://github.com/Ero6067/responsive-portfolio/compare/v3.1.0...v3.1.1
