@@ -14,6 +14,7 @@ The look is neon arcade: deep navy, cyan glow, Dosis and Lato type, a Tokyo arca
 | **About** (`about.html`) | Bio, skills, quick facts and an experience timeline |
 | **Portfolio** (`work.html`) | All projects as cards with tags and links to the code |
 | **Case study** (`case-super-neon-colosseum.html`) | The challenge, my role, process, screenshots and outcome for *Super Neon Colosseum* |
+| **Contact** (`contact.html`) | Availability, what I'm open to, the email address with a copy button, and links to LinkedIn and GitHub |
 
 ## Built with
 
@@ -31,8 +32,9 @@ index.html                      Home
 about.html                      About
 work.html                       Portfolio
 case-super-neon-colosseum.html  Case study (use as a template for more)
+contact.html                    Contact
 css/main.css                    All styles
-src/main.ts                     Menu, header and carousel behaviour (TypeScript source)
+src/main.ts                     Menu, header, carousel and copy-button behaviour (TypeScript source)
 js/main.js                      Compiled from src/main.ts — don't edit by hand
 img/                            Images: WebP for the site, JPG for link previews
 package.json, tsconfig.json     TypeScript build setup

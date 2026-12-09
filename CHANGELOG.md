@@ -14,6 +14,18 @@ Each entry groups changes under **Added**, **Changed**, **Fixed**, **Removed** o
 
 Changes waiting for the next release go here.
 
+## [3.2.0] - 2026-12-08
+
+### Added
+- A Contact page (`contact.html`) in a two-column layout: an "Open to new roles" badge with a pulsing status dot, what I'm open to, location and work style, the email address with **Send an email** and **Copy address** buttons, and cards linking to LinkedIn and GitHub.
+- A copy-to-clipboard script in `src/main.ts`. It confirms the copy on screen and to screen readers, and if the browser blocks clipboard access it selects the address so it can be copied by hand.
+- A "Let's talk" band above the footer on every other page, linking to the Contact page.
+- A ready-made résumé card on the Contact page, commented out until a PDF is added.
+
+### Changed
+- The Contact links in the header and menu, and the About page's **Get in touch** button, now open the Contact page instead of an email app.
+- With reduced motion turned on, looping animations (the scroll cue and the status dot) now stop instead of flickering.
+
 ## [3.1.2] - 2026-12-08
 
 ### Changed
@@ -128,7 +140,8 @@ The original site, built between May and October 2019.
 - Super Neon Colosseum project with a Bootstrap modal and carousel.
 - Font Awesome icons and links to LinkedIn and GitHub.
 
-[Unreleased]: https://github.com/Ero6067/responsive-portfolio/compare/v3.1.2...HEAD
+[Unreleased]: https://github.com/Ero6067/responsive-portfolio/compare/v3.2.0...HEAD
+[3.2.0]: https://github.com/Ero6067/responsive-portfolio/compare/v3.1.2...v3.2.0
 [3.1.2]: https://github.com/Ero6067/responsive-portfolio/compare/v3.1.1...v3.1.2
 [3.1.1]: https://github.com/Ero6067/responsive-portfolio/compare/v3.1.0...v3.1.1
 [3.1.0]: https://github.com/Ero6067/responsive-portfolio/compare/v3.0.0...v3.1.0

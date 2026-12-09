@@ -101,8 +101,60 @@
         });
         mark(0);
     }
+    /* ---------- Copy-to-clipboard buttons (data-copy="text") ---------- */
+    /** How long the "Copied" confirmation stays before the label resets, in ms. */
+    const COPY_RESET_MS = 2500;
+    /** Selects the text of an element so the visitor can copy it by hand. */
+    function selectText(el) {
+        const range = document.createRange();
+        range.selectNodeContents(el);
+        const selection = window.getSelection();
+        selection?.removeAllRanges();
+        selection?.addRange(range);
+    }
+    function initCopyButton(button) {
+        const text = button.dataset["copy"];
+        if (!text)
+            return;
+        const label = button.querySelector("[data-copy-label]");
+        const scope = button.closest("section") ?? document.body;
+        const status = scope.querySelector(".copy-status");
+        const address = scope.querySelector(".email-address");
+        const original = label?.textContent ?? "";
+        let resetTimer;
+        const report = (buttonText, message) => {
+            if (label)
+                label.textContent = buttonText;
+            if (status)
+                status.textContent = message;
+            window.clearTimeout(resetTimer);
+            resetTimer = window.setTimeout(() => {
+                if (label)
+                    label.textContent = original;
+                if (status)
+                    status.textContent = "";
+            }, COPY_RESET_MS);
+        };
+        button.addEventListener("click", async () => {
+            try {
+                // The Clipboard API needs a secure page (https or localhost)
+                if (!navigator.clipboard)
+                    throw new Error("Clipboard API unavailable");
+                await navigator.clipboard.writeText(text);
+                button.classList.add("copied");
+                report("Copied!", `${text} copied to your clipboard.`);
+                window.setTimeout(() => button.classList.remove("copied"), COPY_RESET_MS);
+            }
+            catch {
+                if (address)
+                    selectText(address);
+                report(original, "Couldn't copy automatically. The address is selected: press Ctrl+C (or Cmd+C) to copy it.");
+            }
+        });
+    }
     initMenu();
     initHeader();
     initYear();
     document.querySelectorAll(".carousel").forEach(initCarousel);
+    document.querySelectorAll("button[data-copy]").forEach(initCopyButton);
 })();
