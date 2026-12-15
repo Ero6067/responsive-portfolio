@@ -14,6 +14,12 @@ Each entry groups changes under **Added**, **Changed**, **Fixed**, **Removed** o
 
 Changes waiting for the next release go here.
 
+## [3.2.2] - 2026-12-14
+
+### Changed
+- The Work page shows one large project per row instead of three, with bigger titles, text and cover lettering, so a short project list fills the page.
+- On screens wider than 768px each card puts the image beside the details. The image takes 55% of the card, stays at least 16:10 and fills the full card height. On smaller screens the image sits above the details.
+
 ## [3.2.1] - 2026-12-08
 
 ### Removed
@@ -145,7 +151,8 @@ The original site, built between May and October 2019.
 - Super Neon Colosseum project with a Bootstrap modal and carousel.
 - Font Awesome icons and links to LinkedIn and GitHub.
 
-[Unreleased]: https://github.com/Ero6067/responsive-portfolio/compare/v3.2.1...HEAD
+[Unreleased]: https://github.com/Ero6067/responsive-portfolio/compare/v3.2.2...HEAD
+[3.2.2]: https://github.com/Ero6067/responsive-portfolio/compare/v3.2.1...v3.2.2
 [3.2.1]: https://github.com/Ero6067/responsive-portfolio/compare/v3.2.0...v3.2.1
 [3.2.0]: https://github.com/Ero6067/responsive-portfolio/compare/v3.1.2...v3.2.0
 [3.1.2]: https://github.com/Ero6067/responsive-portfolio/compare/v3.1.1...v3.1.2

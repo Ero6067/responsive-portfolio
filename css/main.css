@@ -822,10 +822,51 @@ main {
 }
 
 /* ---------- Work ---------- */
+/* One large project per row so a short project list still fills the page.
+   Wide screens put the image beside the details; small screens stack them. */
 .projects {
 	display: grid;
-	grid-template-columns: repeat(3, 1fr);
-	gap: 1.5rem;
+	grid-template-columns: 1fr;
+	gap: clamp(1.5rem, 3vw, 2.25rem);
+}
+
+@media (min-width: 769px) {
+	.projects .card {
+		flex-direction: row;
+	}
+	.projects .card-media {
+		flex: 0 0 55%;
+		aspect-ratio: auto;
+	}
+	/* At least 16:10 tall, and stretches with the card when the text runs taller */
+	.projects .card-media::before {
+		content: "";
+		display: block;
+		padding-top: 62.5%;
+	}
+	.projects .card-media img {
+		position: absolute;
+		inset: 0;
+	}
+	.projects .card-body {
+		justify-content: center;
+	}
+}
+
+.projects .card-body {
+	padding: clamp(1.25rem, 2.5vw, 1.9rem) clamp(1.25rem, 2.5vw, 1.9rem) clamp(1.4rem, 2.8vw, 2.1rem);
+}
+
+.projects .card-body h3 {
+	font-size: clamp(1.4rem, 2.6vw, 1.9rem);
+}
+
+.projects .card-body p {
+	font-size: 1.02rem;
+}
+
+.projects .cover span {
+	font-size: clamp(1.5rem, 3.2vw, 2.5rem);
 }
 
 .card {
@@ -1621,9 +1662,6 @@ a.card-media {
 
 /* ---------- Responsive ---------- */
 @media (max-width: 960px) {
-	.projects {
-		grid-template-columns: repeat(2, 1fr);
-	}
 	.about-grid,
 	.contact-grid {
 		grid-template-columns: 1fr;
@@ -1678,9 +1716,6 @@ a.card-media {
 }
 
 @media (max-width: 560px) {
-	.projects {
-		grid-template-columns: 1fr;
-	}
 	.page {
 		padding-top: calc(var(--header-h) + 1.5rem);
 	}
