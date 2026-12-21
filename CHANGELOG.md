@@ -14,6 +14,15 @@ Each entry groups changes under **Added**, **Changed**, **Fixed**, **Removed** o
 
 Changes waiting for the next release go here.
 
+## [3.2.3] - 2026-12-21
+
+### Added
+- A **Live site** button on the Tabletop Roster card, opening https://ero6067.github.io/tabletop-roster/.
+
+### Changed
+- The Marvel: Crisis Protocol List Builder card on the home and Work pages is now **Tabletop Roster**, the project's new name. Its description covers both games it tracks (Marvel: Crisis Protocol and StarCraft), the Work page's tags match today's stack (React, TypeScript, React Router, Vite, Vitest; no more Express, Node.js or React Bootstrap), and its Code links point at the renamed repository, github.com/Ero6067/tabletop-roster.
+- On the home page's Featured Work, Tabletop Roster is now the first of the smaller projects, above Event Booking.
+
 ## [3.2.2] - 2026-12-14
 
 ### Changed
@@ -151,7 +160,8 @@ The original site, built between May and October 2019.
 - Super Neon Colosseum project with a Bootstrap modal and carousel.
 - Font Awesome icons and links to LinkedIn and GitHub.
 
-[Unreleased]: https://github.com/Ero6067/responsive-portfolio/compare/v3.2.2...HEAD
+[Unreleased]: https://github.com/Ero6067/responsive-portfolio/compare/v3.2.3...HEAD
+[3.2.3]: https://github.com/Ero6067/responsive-portfolio/compare/v3.2.2...v3.2.3
 [3.2.2]: https://github.com/Ero6067/responsive-portfolio/compare/v3.2.1...v3.2.2
 [3.2.1]: https://github.com/Ero6067/responsive-portfolio/compare/v3.2.0...v3.2.1
 [3.2.0]: https://github.com/Ero6067/responsive-portfolio/compare/v3.1.2...v3.2.0
