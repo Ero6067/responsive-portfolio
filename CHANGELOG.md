@@ -14,6 +14,11 @@ Each entry groups changes under **Added**, **Changed**, **Fixed**, **Removed** o
 
 Changes waiting for the next release go here.
 
+## [3.2.4] - 2026-12-21
+
+### Changed
+- TypeScript 7.0.2 → 7.1.2, the site's only development package. The compiled `js/main.js` is exactly the same, so nothing changes for visitors.
+
 ## [3.2.3] - 2026-12-21
 
 ### Added
@@ -160,7 +165,8 @@ The original site, built between May and October 2019.
 - Super Neon Colosseum project with a Bootstrap modal and carousel.
 - Font Awesome icons and links to LinkedIn and GitHub.
 
-[Unreleased]: https://github.com/Ero6067/responsive-portfolio/compare/v3.2.3...HEAD
+[Unreleased]: https://github.com/Ero6067/responsive-portfolio/compare/v3.2.4...HEAD
+[3.2.4]: https://github.com/Ero6067/responsive-portfolio/compare/v3.2.3...v3.2.4
 [3.2.3]: https://github.com/Ero6067/responsive-portfolio/compare/v3.2.2...v3.2.3
 [3.2.2]: https://github.com/Ero6067/responsive-portfolio/compare/v3.2.1...v3.2.2
 [3.2.1]: https://github.com/Ero6067/responsive-portfolio/compare/v3.2.0...v3.2.1

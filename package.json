@@ -1,6 +1,6 @@
 {
 	"name": "responsive-portfolio",
-	"version": "3.2.3",
+	"version": "3.2.4",
 	"private": true,
 	"description": "Kris Lafrance's portfolio site, written in TypeScript and compiled to plain JavaScript.",
 	"author": "Kris Lafrance",
@@ -15,6 +15,6 @@
 		"typecheck": "tsc --noEmit"
 	},
 	"devDependencies": {
-		"typescript": "7.0.2"
+		"typescript": "7.1.2"
 	}
 }
