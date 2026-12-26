@@ -1045,6 +1045,7 @@ main {
 .carousel-track img {
 	flex: 0 0 100%;
 	width: 100%;
+	height: auto; /* let aspect-ratio win over the HTML height attribute */
 	aspect-ratio: 16 / 9;
 	object-fit: cover;
 	scroll-snap-align: center;

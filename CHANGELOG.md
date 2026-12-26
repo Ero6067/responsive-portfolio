@@ -14,6 +14,12 @@ Each entry groups changes under **Added**, **Changed**, **Fixed**, **Removed** o
 
 Changes waiting for the next release go here.
 
+## [3.2.6] - 2026-12-25
+
+### Fixed
+- The Super Neon Colosseum carousel shows every screenshot at 16:9. The images kept the height from their HTML attributes, which left a large gap under the first one on desktop and cropped them all to narrow strips on phones.
+- Removed the "Activate Windows" watermark from the arena screenshot (`snc-02`) and the title screen (`snc-cover`), including the link preview image (`og-snc.jpg`).
+
 ## [3.2.5] - 2026-12-25
 
 ### Changed
@@ -173,7 +179,8 @@ The original site, built between May and October 2019.
 - Super Neon Colosseum project with a Bootstrap modal and carousel.
 - Font Awesome icons and links to LinkedIn and GitHub.
 
-[Unreleased]: https://github.com/Ero6067/responsive-portfolio/compare/v3.2.5...HEAD
+[Unreleased]: https://github.com/Ero6067/responsive-portfolio/compare/v3.2.6...HEAD
+[3.2.6]: https://github.com/Ero6067/responsive-portfolio/compare/v3.2.5...v3.2.6
 [3.2.5]: https://github.com/Ero6067/responsive-portfolio/compare/v3.2.4...v3.2.5
 [3.2.4]: https://github.com/Ero6067/responsive-portfolio/compare/v3.2.3...v3.2.4
 [3.2.3]: https://github.com/Ero6067/responsive-portfolio/compare/v3.2.2...v3.2.3
