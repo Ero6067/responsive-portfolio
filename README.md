@@ -10,9 +10,9 @@ The look is neon arcade: deep navy, cyan glow, Dosis and Lato type, a Tokyo arca
 
 | Page | What it shows |
 |---|---|
-| **Home** (`index.html`) | Name, tagline and contact links over the arcade hero, then a featured work section with three highlighted projects |
+| **Home** (`index.html`) | Name, tagline and contact links over the arcade hero, then a featured work section with two highlighted projects |
 | **About** (`about.html`) | Bio, skills, quick facts and an experience timeline |
-| **Portfolio** (`work.html`) | All projects as cards with tags and links to the code |
+| **Portfolio** (`work.html`) | Selected projects as cards with tags and links to the code |
 | **Case study** (`case-super-neon-colosseum.html`) | The challenge, my role, process, screenshots and outcome for *Super Neon Colosseum* |
 | **Contact** (`contact.html`) | Availability, what I'm open to, the email address with a copy button, and links to LinkedIn and GitHub |
 

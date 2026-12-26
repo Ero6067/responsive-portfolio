@@ -14,6 +14,14 @@ Each entry groups changes under **Added**, **Changed**, **Fixed**, **Removed** o
 
 Changes waiting for the next release go here.
 
+## [3.2.5] - 2026-12-25
+
+### Changed
+- Featured Work on the home page shows its two projects as equal-width cards with matching image heights, instead of one large card beside two stacked ones.
+
+### Removed
+- eCom Shop, Event Booking, PlayConnect and Retro Space Shooter from the Work page, and Event Booking from the home page, so the site focuses on Super Neon Colosseum and Tabletop Roster for now. The removed cards are still in the v3.2.4 tag.
+
 ## [3.2.4] - 2026-12-21
 
 ### Changed
@@ -165,7 +173,8 @@ The original site, built between May and October 2019.
 - Super Neon Colosseum project with a Bootstrap modal and carousel.
 - Font Awesome icons and links to LinkedIn and GitHub.
 
-[Unreleased]: https://github.com/Ero6067/responsive-portfolio/compare/v3.2.4...HEAD
+[Unreleased]: https://github.com/Ero6067/responsive-portfolio/compare/v3.2.5...HEAD
+[3.2.5]: https://github.com/Ero6067/responsive-portfolio/compare/v3.2.4...v3.2.5
 [3.2.4]: https://github.com/Ero6067/responsive-portfolio/compare/v3.2.3...v3.2.4
 [3.2.3]: https://github.com/Ero6067/responsive-portfolio/compare/v3.2.2...v3.2.3
 [3.2.2]: https://github.com/Ero6067/responsive-portfolio/compare/v3.2.1...v3.2.2
